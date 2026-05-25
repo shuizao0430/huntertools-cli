@@ -71,7 +71,7 @@
     "@types/node": "^22.13.10",
     "@types/turndown": "^5.0.6",
     "@types/ws": "^8.5.13",
-    "tsx": "^4.19.3",
+    "tsx": "^4.22.3",
     "typescript": "^6.0.2",
     "vitepress": "^1.6.4",
     "vitest": "^4.1.0"
